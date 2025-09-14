@@ -1,0 +1,50 @@
+{
+    "userName": {
+        "GetFieldBy": "Name",
+        "ValueToFind": "Username"
+    },
+    "password": {
+        "GetFieldBy": "id",
+        "ValueToFind": "Password"
+    },
+    "login_btn": {
+        "GetFieldBy": "xpath",
+        "ValueToFind": "//button[normalize-space()='Log In']"
+    },
+    "add_btn": {
+        "GetFieldBy": "id",
+        "ValueToFind": "add"
+    },
+    "name_txt": {
+        "GetFieldBy": "name",
+        "ValueToFind": "firstName"
+    },
+    "ln_txt": {
+        "GetFieldBy": "name",
+        "ValueToFind": "lastName"
+    },
+    "dependants_txt": {
+        "GetFieldBy": "name",
+        "ValueToFind": "dependants"
+    },
+    "add_emp_btn": {
+        "GetFieldBy": "id",
+        "ValueToFind": "addEmployee"
+    },
+    "edit_emp_btn": {
+        "GetFieldBy": "xpath",
+        "ValueToFind": "//i[@class='fas fa-edit']"
+    },
+    "edit_save_btn": {
+        "GetFieldBy": "id",
+        "ValueToFind": "updateEmployee"
+    },
+    "rm_btn": {
+        "GetFieldBy": "xpath",
+        "ValueToFind": "//i[@class='fas fa-times']"
+    },
+    "rm_save_btn": {
+        "GetFieldBy": "xpath",
+        "ValueToFind": "//button[@id='deleteEmployee']"
+    }
+}
